@@ -15,6 +15,18 @@ a {
   cursor: pointer;
 }
 
+#gradient-one {
+  background-image: linear-gradient(white, black);
+}
+
+#gradient-two {
+  background: radial-gradient(purple, black);
+}
+
+#gradient-three {
+  background: linear-gradient(white, blue, black);
+}
+
 .sidebar {
   padding: 15px 0px;
   width: 15%;
@@ -27,6 +39,12 @@ a {
 .gradient {
   width: 85%;
   background-color: bisque;
+  height: 100%;
+  overflow: auto;
+}
+.gradient div {
+  height: 100%;
+  width: 100%;
 }
 .items {
   display: flex;
